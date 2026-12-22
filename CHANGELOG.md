@@ -2,6 +2,23 @@
 
 All notable changes to `laravel-cloudflare` will be documented in this file.
 
+## v3.0.3 - 2026-12-22
+
+Nothing to change on upgrade: the package's own code is as it was in v3.0.2. An application picks the new Boost text up on its next `boost:update`.
+
+### Changed
+
+- **The Boost guideline and setup skill describe only the current wiring.** They no longer mention what older docs recommended. Reading the list at boot is still named as the thing not to do, with the reason.
+- **The setup skill's description names installing the package**, and the section in its body that repeated the description is gone.
+- The test suite also runs on PHP 8.6.
+- The bundled fallback list was checked against Cloudflare's live list on the release date. No range changed.
+
+## v3.0.2 - 2026-09-02
+
+### Changed
+
+- **The setup skill's description names the symptoms it helps with**, such as a client IP that still shows a Cloudflare address. An agent chooses a skill by its description, and these were named only in the body.
+
 ## v3.0.1 - 2026-08-08
 
 Release that takes the trusted proxy list off the boot path.

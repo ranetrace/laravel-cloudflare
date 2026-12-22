@@ -13,8 +13,7 @@
  *
  * (a maintainer/release tool, run from the package repo before tagging).
  *
- * Last generated against https://www.cloudflare.com/ips-v4 and
- * https://www.cloudflare.com/ips-v6.
+ * Last generated: 2026-12-22.
  */
 
 return [
