@@ -3,20 +3,12 @@ name: laravel-cloudflare-setup
 description: >-
   Install and configure Laravel Cloudflare: replace TrustProxies with
   TrustCloudflareProxies, schedule IP refreshes, read the cached ranges. Use when
-  wiring proxy trust for Cloudflare, when the client IP still shows a Cloudflare
-  address, when IP lists come back empty, or when logs say the cache store could
-  not be read.
+  installing the package, when wiring proxy trust for Cloudflare, when the client
+  IP still shows a Cloudflare address, when IP lists come back empty, or when logs
+  say the cache store could not be read.
 ---
 
 # Laravel Cloudflare Setup
-
-## When to use this skill
-
-Use this skill when:
-- Installing the laravel-cloudflare package
-- Configuring TrustProxies middleware for Cloudflare
-- Setting up automated IP refresh scheduling
-- Debugging proxy or IP detection issues
 
 ## Installation Steps
 
