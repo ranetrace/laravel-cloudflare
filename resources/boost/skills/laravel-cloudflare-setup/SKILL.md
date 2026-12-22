@@ -55,7 +55,7 @@ return Application::configure(basePath: dirname(__DIR__))
     ->create();
 ```
 
-**Important**: Never resolve the IP list at boot — not in an `app()->booted()` callback handed to `trustProxies(at: ...)`, which earlier versions of this package recommended, and not anywhere else in `bootstrap/app.php`. The list comes from the cache, and a boot that needs the cache fails wherever the cache is not reachable yet: `composer install` runs `package:discover` before a `.env` exists, so `CACHE_STORE` falls back to `database` and every `php artisan` invocation dies on a database nobody has created. `TrustCloudflareProxies` reads the list while handling a request, the only moment proxy trust is needed.
+**Important**: Never resolve the IP list at boot — not in an `app()->booted()` callback handed to `trustProxies(at: ...)`, and not anywhere else in `bootstrap/app.php`. The list comes from the cache, and a boot that needs the cache fails wherever the cache is not reachable yet: `composer install` runs `package:discover` before a `.env` exists, so `CACHE_STORE` falls back to `database` and every `php artisan` invocation dies on a database nobody has created. `TrustCloudflareProxies` reads the list while handling a request, the only moment proxy trust is needed.
 
 Proxies to trust besides Cloudflare (a local web server, a load balancer) go in `laravel-cloudflare.trust_proxies.additional`, not in a second `trustProxies(at: ...)` call — this middleware does not consult it.
 
